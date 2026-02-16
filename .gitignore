@@ -1,0 +1,33 @@
+# OpenClaw specific
+*.log
+*.tmp
+cache/
+temp/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files (keep recent)
+!openclaw.json.backup.*
+
+# Secrets and keys
+*.key
+*.pem
+*.p12
+secrets/
+.env
+local/
+
+# Runtime files
+*.pid
+*.sock
+
+# OpenClaw workspace
+workspace/*/memory/*.md
+workspace/*/logs/
+workspace/*/*.json
